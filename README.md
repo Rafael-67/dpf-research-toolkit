@@ -1,5 +1,7 @@
 # Delivered Protection Framework Research Platform (DPF-RP)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24649584.svg)](https://doi.org/10.5281/zenodo.24649584)
+
 **Current versions:** Core 1.1 · Platform 1.2.0 · Data Schema 1.1.
 
 Phase 0 includes the structured F1–F6 workflow, Scientific Dashboard,
