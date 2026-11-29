@@ -1,15 +1,33 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it using the metadata below."
-title: "Delivered Protection Framework Research Platform (DPF-RP)"
+message: "If you use this software, please cite it using the metadata provided below."
 type: software
-version: 1.2.0
-date-released: 2026-11-29
+title: "Delivered Protection Framework Research Platform (DPF-RP)"
+abstract: >-
+  Interactive, bilingual (English/Spanish) browser-based implementation of the
+  Delivered Protection Framework (DPF) for structured documentation, scoring,
+  and inter-rater reliability analysis of protection delivery in complex
+  interventions. Includes a standalone quick-assessment tool, a multi-user
+  assessment platform with persistent local storage, and a data analytics
+  module with formal Cohen's kappa / Fleiss' kappa inter-rater reliability
+  analysis.
 authors:
-  - name: "Anonymous authors"
+  - family-names: Cena-Diez
+    given-names: Rafael
+    orcid: "https://orcid.org/0000-0001-9987-395X"
+version: 1.2.0
+date-released: "2026-11-29"
+license: MIT
+doi: 10.5281/zenodo.24649584
 repository-code: "https://github.com/Rafael-67/dpf-research-toolkit"
 url: "https://rafael-67.github.io/dpf-research-toolkit/"
-license: MIT
 keywords:
-  - biosafety
-  - human factors
-  - content validation
+  - protection delivery
+  - delivered protection
+  - implementation science
+  - health systems
+  - quality improvement
+  - inter-rater reliability
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24649584
+    description: "Version DOI for DPF-RP v1.2.0"
