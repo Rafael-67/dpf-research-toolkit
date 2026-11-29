@@ -1,11 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
-title: "Delivered Protection Framework Research Toolkit"
+title: "Delivered Protection Framework Research Platform (DPF-RP)"
 type: software
 version: 1.2.0
-date-released: 2026-07-22
+date-released: 2026-11-29
 authors:
   - name: "Anonymous authors"
 repository-code: "https://github.com/Rafael-67/dpf-research-toolkit"
-notes: "Author metadata retained from the source snapshot; maintainers should verify authorship and release date before citing."
+url: "https://rafael-67.github.io/dpf-research-toolkit/"
 license: MIT
+keywords:
+  - biosafety
+  - human factors
+  - content validation
