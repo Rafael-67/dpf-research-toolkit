@@ -1,15 +1,34 @@
 {
   "title": "Delivered Protection Framework Research Platform (DPF-RP)",
-  "upload_type": "software",
   "version": "1.2.0",
-  "description": "Browser-based research platform implementing the six-field matrix and inter-rater agreement procedures for Phase 0 content validation.",
+  "publication_date": "2026-11-29",
   "creators": [
     {
-      "name": "Anonymous authors"
+      "name": "Cena-Diez, Rafael",
+      "orcid": "0000-0001-9987-395X"
     }
   ],
-  "license": "mit",
+  "description": "Interactive, bilingual (English/Spanish) browser-based implementation of the Delivered Protection Framework (DPF) for structured documentation, scoring, and inter-rater reliability analysis of protection delivery in complex interventions. Includes a standalone quick-assessment tool, a multi-user assessment platform with persistent local storage, and a data analytics module with formal Cohen's kappa / Fleiss' kappa inter-rater reliability analysis.",
   "access_right": "open",
-  "keywords": ["biosafety", "human factors", "content validation"],
-  "language": "eng"
+  "license": "MIT",
+  "keywords": [
+    "protection delivery",
+    "delivered protection",
+    "implementation science",
+    "health systems",
+    "quality improvement",
+    "inter-rater reliability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Rafael-67/dpf-research-toolkit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://rafael-67.github.io/dpf-research-toolkit/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }
