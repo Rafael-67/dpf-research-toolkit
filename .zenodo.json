@@ -1,0 +1,15 @@
+{
+  "title": "Delivered Protection Framework Research Platform (DPF-RP)",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "description": "Browser-based research platform implementing the six-field matrix and inter-rater agreement procedures for Phase 0 content validation.",
+  "creators": [
+    {
+      "name": "Anonymous authors"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": ["biosafety", "human factors", "content validation"],
+  "language": "eng"
+}
